@@ -1,6 +1,6 @@
 ﻿<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0b3b5b,100:22d3ee&height=220&section=header&text=Vicky&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Mixed%20Security%20Researcher%20%E2%80%A2%20Blue%20Team%20%2B%20Red%20Team%20%E2%80%A2%20CTF%20Player&descAlignY=58&descSize=18" width="100%" alt="header" />
+<img src="./assets/cyber-banner.gif" width="100%" alt="Cyber security animated banner" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Vicky+%F0%9F%91%8B;Mixed+Security+Researcher+%F0%9F%94%90;Web+%7C+API+%7C+Mobile+%7C+DFIR;I+learn%2C+build%2C+break%2C+and+document." alt="Typing SVG" />
 
@@ -114,8 +114,6 @@ workflow: Learn -> Build -> Test Safely -> Document
     <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/ViCkY-233/ViCkY-233/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
-
-<sub>Snake animation appears after the profile repo has a GitHub Action that generates it.</sub>
 
 ---
 
