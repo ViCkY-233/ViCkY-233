@@ -1,86 +1,148 @@
 ﻿<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:111827&height=120&section=header&text=Vicky&fontColor=e5e7eb&fontSize=52&fontAlignY=55&desc=Mixed%20Security%20Researcher%20%7C%20Blue%20Team%20%2B%20Red%20Team&descAlignY=78&descSize=16" width="100%" alt="Vicky profile header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:0b3b5b,100:22d3ee&height=220&section=header&text=Vicky&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Mixed%20Security%20Researcher%20%E2%80%A2%20Blue%20Team%20%2B%20Red%20Team%20%E2%80%A2%20CTF%20Player&descAlignY=58&descSize=18" width="100%" alt="header" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=Security+labs+%7C+CTFs+%7C+writeups;Web+%2B+API+%2B+Mobile+testing;Learn+%E2%86%92+Build+%E2%86%92+Break+%E2%86%92+Document" alt="Typing SVG" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2600&pause=900&color=22D3EE&center=true&vCenter=true&width=900&lines=Hi%2C+I'm+Vicky+%F0%9F%91%8B;Mixed+Security+Researcher+%F0%9F%94%90;Web+%7C+API+%7C+Mobile+%7C+DFIR;I+learn%2C+build%2C+break%2C+and+document." alt="Typing SVG" />
 
 <p>
-  <a href="https://github.com/ViCkY-233"><img src="https://img.shields.io/badge/GitHub-ViCkY--233-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-  <a href="https://github.com/ViCkY-233?tab=followers"><img src="https://img.shields.io/github/followers/ViCkY-233?style=for-the-badge&logo=github&label=Followers&color=0ea5e9" alt="Followers" /></a>
-  <img src="https://komarev.com/ghpvc/?username=ViCkY-233&style=for-the-badge&color=0f766e&label=Profile+Views" alt="Profile views" />
+  <a href="https://github.com/ViCkY-233"><img src="https://img.shields.io/badge/GitHub-ViCkY--233-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/ViCkY-233?tab=followers"><img src="https://img.shields.io/github/followers/ViCkY-233?style=for-the-badge&logo=github&label=Followers&color=0891b2" alt="Followers" /></a>
+  <a href="https://github.com/ViCkY-233?tab=repositories"><img src="https://img.shields.io/github/stars/ViCkY-233?style=for-the-badge&logo=github&label=Stars&color=0ea5e9" alt="Stars" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ViCkY-233&style=for-the-badge&color=155e75&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 </div>
 
-## About
+---
 
-I'm **Vicky** (`@ViCkY-233`), a mixed security researcher building skills through hands-on labs, CTFs, and practical writeups.
+## 🧠 About Me
 
-- 🔴 **Red team side:** recon, web/API testing, mobile assessment, vulnerability analysis
-- 🔵 **Blue team side:** log analysis, detection mindset, hardening, incident response basics
-- 🧪 **Current mode:** learn → build → test safely → document
-- 📝 **Rule:** prove impact, keep evidence, stay ethical
-
-## Focus Areas
-
-```text
-Web Security      █████████░░  in progress
-API Testing       ████████░░░  in progress
-Mobile Security   ███████░░░░  in progress
-DFIR / SOC        ██████░░░░░  learning
-Automation        ███████░░░░  building
+```yaml
+name: Vicky
+alias: ViCkY-233
+role: Mixed Security Researcher
+focus:
+  - Web & API Security
+  - Mobile App Security
+  - CTFs and Labs
+  - SOC / DFIR mindset
+mindset: "Understand the system before you try to break it."
+workflow: Learn -> Build -> Test Safely -> Document
 ```
 
-## Toolbox
+- 🔴 Red team side: recon, testing, exploitation labs, vulnerability analysis
+- 🔵 Blue team side: logs, detection thinking, hardening, incident response basics
+- 📝 I like turning labs into clear notes, evidence, and writeups
+- 🌱 Currently sharpening practical security skills every day
+
+---
+
+## ⚡ Tech & Security Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,bash,powershell,linux,windows,git,github,docker,js,html,vscode&perline=11" alt="Skills and tools" />
+  <img src="https://skillicons.dev/icons?i=python,bash,powershell,linux,kali,windows,git,github,docker,js,html,css,vscode&perline=7" alt="Skill icons" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white" alt="Burp Suite" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
-  <img src="https://img.shields.io/badge/Nmap-00457C?style=flat-square&logoColor=white" alt="Nmap" />
-  <img src="https://img.shields.io/badge/OWASP-000000?style=flat-square&logo=owasp&logoColor=white" alt="OWASP" />
-  <img src="https://img.shields.io/badge/jadx-3B82F6?style=flat-square&logoColor=white" alt="jadx" />
-  <img src="https://img.shields.io/badge/ffuf-222222?style=flat-square&logoColor=white" alt="ffuf" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Nmap-0B3D91?style=for-the-badge&logoColor=white" alt="Nmap" />
+  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP" />
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" alt="Metasploit" />
+  <img src="https://img.shields.io/badge/ffuf-222222?style=for-the-badge&logoColor=white" alt="ffuf" />
+  <img src="https://img.shields.io/badge/jadx-3B82F6?style=for-the-badge&logoColor=white" alt="jadx" />
 </div>
 
-## Featured Work
+---
 
-| Project | Type | Notes |
-|---|---|---|
-| PHP2SHELL Lab | Lab / Walkthrough | Offenso University PHP challenge (staged locally, private) |
-| OWASP Mobile Audit | Mobile Security | Android assessment notes, evidence, and reporting workflow |
-| Vice CTF | CTF / Build | Challenge design and solve workflow practice |
-| Security Notes | Learning | Commands, checklists, and repeatable testing process |
+## 🚀 What I'm Working On
 
-## GitHub Stats
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🔐 Security Practice</h3>
+      <ul>
+        <li>Web & API vulnerability labs</li>
+        <li>Mobile app assessment practice</li>
+        <li>CTF challenges and walkthroughs</li>
+        <li>Evidence-based reporting</li>
+      </ul>
+    </td>
+    <td width="50%">
+      <h3>🛠️ Building</h3>
+      <ul>
+        <li>Security notes & checklists</li>
+        <li>Lab setups and automation scripts</li>
+        <li>Clean documentation habits</li>
+        <li>Portfolio-ready case files</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 📊 GitHub Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ViCkY-233&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViCkY-233&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ViCkY-233&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&rank_icon=github" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ViCkY-233&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=8" alt="Top languages" />
 </div>
+
+<br/>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=ViCkY-233&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
+  <img width="70%" src="https://streak-stats.demolab.com?user=ViCkY-233&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak" />
 </div>
 
-## Currently Learning
+<br/>
 
-- Web & API exploitation fundamentals
-- Android app security testing
-- Network traffic analysis
-- Linux / PowerShell automation
-- Detection and incident response thinking
+<div align="center">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ViCkY-233&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true" alt="Activity graph" />
+</div>
+
+---
+
+## 🐍 Contribution Animation
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ViCkY-233/ViCkY-233/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ViCkY-233/ViCkY-233/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/ViCkY-233/ViCkY-233/output/github-contribution-grid-snake.svg" />
+  </picture>
+</div>
+
+<sub>Snake animation appears after the profile repo has a GitHub Action that generates it.</sub>
+
+---
+
+## 🎯 Current Focus
+
+<div align="center">
+
+`Web Security` • `API Testing` • `Android Security` • `CTF Practice` • `Linux` • `Detection Mindset`
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
+</div>
 
 ---
 
 <div align="center">
-  <sub>Built for GitHub profile <code>ViCkY-233</code> · cybersecurity portfolio in progress</sub>
+
+### 🤝 Let's Connect
+
+<a href="https://github.com/ViCkY-233"><img src="https://img.shields.io/badge/Follow_on_GitHub-0f172a?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" /></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:0b3b5b,100:0f172a&height=120&section=footer" width="100%" alt="footer" />
+
 </div>
